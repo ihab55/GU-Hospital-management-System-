@@ -1,0 +1,6 @@
+D:\Courses\Projects\Gu Hospital Management System\GU_HospitalDataAccessLayer\bin\Debug\GU_HospitalDataAccessLayer.dll
+D:\Courses\Projects\Gu Hospital Management System\GU_HospitalDataAccessLayer\bin\Debug\GU_HospitalDataAccessLayer.pdb
+D:\Courses\Projects\Gu Hospital Management System\GU_HospitalDataAccessLayer\obj\Debug\GU_HospitalDataAccessLayer.csproj.AssemblyReference.cache
+D:\Courses\Projects\Gu Hospital Management System\GU_HospitalDataAccessLayer\obj\Debug\GU_HospitalDataAccessLayer.csproj.CoreCompileInputs.cache
+D:\Courses\Projects\Gu Hospital Management System\GU_HospitalDataAccessLayer\obj\Debug\GU_HospitalDataAccessLayer.dll
+D:\Courses\Projects\Gu Hospital Management System\GU_HospitalDataAccessLayer\obj\Debug\GU_HospitalDataAccessLayer.pdb

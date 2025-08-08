@@ -1,0 +1,73 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Courses\\Projects\\Gu Hospital Management System\\GU_Hospital_PresntationLayer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{53279CD6-4480-492B-BE4A-33A1B88F11E1}|..\\GU_HospitalDataAccessLayer\\GU_HospitalDataAccessLayer.csproj|d:\\courses\\projects\\gu hospital management system\\gu_hospitaldataaccesslayer\\clsuserdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53279CD6-4480-492B-BE4A-33A1B88F11E1}|..\\GU_HospitalDataAccessLayer\\GU_HospitalDataAccessLayer.csproj|d:\\courses\\projects\\gu hospital management system\\gu_hospitaldataaccesslayer\\clspatientdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53279CD6-4480-492B-BE4A-33A1B88F11E1}|..\\GU_HospitalDataAccessLayer\\GU_HospitalDataAccessLayer.csproj|d:\\courses\\projects\\gu hospital management system\\gu_hospitaldataaccesslayer\\clspersondata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "clsPersonData.cs",
+              "DocumentMoniker": "D:\\Courses\\Projects\\Gu Hospital Management System\\GU_HospitalDataAccessLayer\\clsPersonData.cs",
+              "RelativeDocumentMoniker": "..\\GU_HospitalDataAccessLayer\\clsPersonData.cs",
+              "ToolTip": "D:\\Courses\\Projects\\Gu Hospital Management System\\GU_HospitalDataAccessLayer\\clsPersonData.cs",
+              "RelativeToolTip": "..\\GU_HospitalDataAccessLayer\\clsPersonData.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T22:36:22.669Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "clsUserData.cs",
+              "DocumentMoniker": "D:\\Courses\\Projects\\Gu Hospital Management System\\GU_HospitalDataAccessLayer\\clsUserData.cs",
+              "RelativeDocumentMoniker": "..\\GU_HospitalDataAccessLayer\\clsUserData.cs",
+              "ToolTip": "D:\\Courses\\Projects\\Gu Hospital Management System\\GU_HospitalDataAccessLayer\\clsUserData.cs",
+              "RelativeToolTip": "..\\GU_HospitalDataAccessLayer\\clsUserData.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAA1wOMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T23:16:58.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "clsPatientData.cs",
+              "DocumentMoniker": "D:\\Courses\\Projects\\Gu Hospital Management System\\GU_HospitalDataAccessLayer\\clsPatientData.cs",
+              "RelativeDocumentMoniker": "..\\GU_HospitalDataAccessLayer\\clsPatientData.cs",
+              "ToolTip": "D:\\Courses\\Projects\\Gu Hospital Management System\\GU_HospitalDataAccessLayer\\clsPatientData.cs",
+              "RelativeToolTip": "..\\GU_HospitalDataAccessLayer\\clsPatientData.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAgwJwAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T22:38:18.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
